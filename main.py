@@ -25,7 +25,7 @@ import heapq
 import math
 import bisect
 from itertools import permutations
-# 直前の提出：https://atcoder.jp/contests/adt_all_20261102_1/submissions/80560261
+# 直近の提出：https://atcoder.jp/contests/abc483/submissions/80689441
 
 #########################################################################
 # main
